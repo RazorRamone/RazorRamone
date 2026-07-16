@@ -13,7 +13,7 @@ Welcome to my GitHub profile! I'm an Online Shopping Assistant at Sainsburys wit
 ## 💼 Professional Background
 
 **Current Role:** Online Shopping Assistant at Sainsburys  
-**Expertise:** Sales & Marketing, Critical Thinking, Administration
+**Expertise:** Sales & Marketing, Critical Thinking, Administration, Logistics & Warehouse
 
 I combine analytical thinking with practical problem-solving to drive results. My background in retail and customer-facing roles has honed my ability to understand user needs and translate them into meaningful technical solutions.
 
@@ -51,7 +51,7 @@ I combine analytical thinking with practical problem-solving to drive results. M
 
 - **Portfolio & Projects:** [www.dronethis.co.uk](https://www.dronethis.co.uk)
 - **LinkedIn:** [Paul Middleton](https://linkedin.com/in/paulmiddleton)
-- **Twitter:** [@RazorRamone](https://twitter.com/RazorRamone)
+- **Twitter:** [buoythesea]https://x.com/buoythesea
 
 ---
 
