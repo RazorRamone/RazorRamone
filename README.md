@@ -1,4 +1,4 @@
-# Hi there, I'm Paul Middleton 👋
+# Hi there,👋
 
 Welcome to my GitHub profile! I'm an Online Shopping Assistant at Sainsburys with a passion for leveraging technology to solve real-world problems—especially in network security, AI/ML, IoT, and data visualization.
 
