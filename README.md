@@ -50,7 +50,7 @@ I combine analytical thinking with practical problem-solving to drive results. M
 ## 🤝 Connect With Me
 
 - **Portfolio & Projects:** [www.dronethis.co.uk](https://www.dronethis.co.uk)
-- **LinkedIn:** [Paul Middleton](https://linkedin.com/in/paulmiddleton)
+- **LinkedIn:** [Paul Middleton](https://www.linkedin.com/in/paul-middleton-603a83422/)
 - **Twitter:** [buoythesea]https://x.com/buoythesea
 - **Bluesky** [buoythesea.bsky.social]https://bsky.app/profile/buoythesea.bsky.social
 
